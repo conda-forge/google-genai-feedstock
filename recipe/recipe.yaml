@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-genai
-  version: "3.10.0"
+  version: "3.11.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/google_genai-${{ version }}.tar.gz
-  sha256: fc9f1ca10b061012292d29bc94e5f7926c98d335421f0092aa8244702d210ca5
+  sha256: 8e77701f6bc9d91149f10a40fdedc2aafd1f88827ad8a7c5b761ab5405645698
 
 build:
   number: 0
